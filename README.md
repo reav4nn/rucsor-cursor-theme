@@ -4,7 +4,11 @@ A cursor theme where the pointer is just a dot.
 
 [![Rucsor](preview.gif)](preview.mp4)
 
-It stretches into a line over text, changes color over links, squishes when you click and has a snack while you wait. On Omarchy it takes its colors from your theme.
+It stretches into a line over text, changes color over links, squishes when you click and has a snack while you wait.
+
+On Omarchy it takes its colors from your theme.
+
+[![Rucsor changing colors with the theme](themes.gif)](themes.mp4)
 
 ## Omarchy
 
